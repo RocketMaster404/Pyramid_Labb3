@@ -7,13 +7,16 @@
 
       static int InputNumber()
       {
+         // Section where the user inputs height of the Pyramid. 
+         // While loop to make sure the user uses numbers
+
          int inputNumber;
          Console.WriteLine("Fyll i hur hög pyramid du vill bygga:");
          while (!int.TryParse(Console.ReadLine(), out inputNumber))
          {
             Console.WriteLine("Du måste ange heltal");
          }
-         Console.Clear();
+         Console.Clear(); // Cleaner interface - removes the user input screen and just shows pyramid
 
          return inputNumber;
       }
